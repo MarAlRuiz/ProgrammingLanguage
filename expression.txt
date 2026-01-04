@@ -1,0 +1,5 @@
+let k := 1
+let stop := 5
+while k /= stop:
+	display k
+	let k := k+1
